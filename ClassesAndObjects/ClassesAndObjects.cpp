@@ -34,6 +34,8 @@ public:
   virtual string describe() {
     return name + ", finishes: " + to_string(finishCount);
   }
+
+  virtual ~Player() = default;
 };
 
 class Racer : public Player {
